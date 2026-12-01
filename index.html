@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdullah Alblushi — Software Engineering Student</title>
+  <meta name="description" content="Portfolio of Abdullah Alblushi, ICT &amp; software engineering student at Bahrain Polytechnic. Full-stack projects in C#, React, Java and Swift.">
+  <meta property="og:title" content="Abdullah Alblushi — Software Engineering Student">
+  <meta property="og:description" content="Full-stack projects in C#, React, Java and Swift. Based in Bahrain.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='32' y='45' font-family='Helvetica,Arial,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23fff'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Abdullah Alblushi, home">A.A.</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#clock">World clock</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <p class="eyebrow">Bahrain · Final-year ICT student</p>
+      <h1>Abdullah<br>Alblushi</h1>
+      <p class="lede">Software engineering student building full-stack web and mobile projects with C#, React, Java and Swift. Looking for a 12-week final-year internship starting February 2027.</p>
+      <div class="cta">
+        <a class="btn primary" href="assets/Abdullah-Alblushi-CV.pdf" download>Download CV</a>
+        <a class="btn" href="https://github.com/AboodAlblushi" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/abdullah-albalooshi-92742529a/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" aria-labelledby="about-h">
+      <h2 id="about-h" class="label">About</h2>
+      <div class="about-grid">
+        <p>I'm completing a Bachelor of ICT (Programming major) at Bahrain Polytechnic, graduating in 2027. I've built e-commerce and portfolio sites, completed a six-month full-stack programme covering Java, Spring Boot, React and PostgreSQL, and done a hands-on IT internship.</p>
+        <p>I learn by building and I'm happiest when a project forces me to figure something out. I also have a short stint on the business side, helping plan a delivery app, recruit staff and sign merchants, which taught me how software meets operations.</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h" class="label">Projects</h2>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>MiniCommerceApp</h3>
+          <p class="tags">C# · ASP.NET Core MVC · .NET 8</p>
+        </div>
+        <p>An e-commerce web app with a product catalogue, shopping cart, checkout form and order confirmation page. Built during my IT internship at CodeXperts.</p>
+        <p class="links"><a href="https://github.com/AboodAlblushi/MiniCommerceApp" target="_blank" rel="noopener">View on GitHub →</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>World Clock</h3>
+          <p class="tags">React · Vite · Bootstrap</p>
+        </div>
+        <p>A multi-timezone clock that updates every second. There's a live version of it further down this page.</p>
+        <p class="links">
+          <a href="#clock">See it live ↓</a>
+          <a href="https://github.com/AboodAlblushi/World-clock" target="_blank" rel="noopener">View on GitHub →</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>To-Do List App</h3>
+          <p class="tags">Swift · iOS · University project</p>
+        </div>
+        <p>A to-do list mobile app written in Swift as part of my Mobile Programming coursework.</p>
+        <div class="shots" data-shots="todo" aria-label="To-Do List App design prototype screenshots"></div>
+        <p class="shots-note" data-note="todo" hidden>Figma design prototype</p>
+        <p class="links"><a href="https://github.com/AboodAlblushi/ToDoList" target="_blank" rel="noopener">View on GitHub →</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Personality Quiz App</h3>
+          <p class="tags">Swift · iOS · University project</p>
+        </div>
+        <p>An interactive personality quiz mobile app written in Swift as part of my university coursework.</p>
+        <div class="shots" data-shots="quiz" aria-label="Personality Quiz App design prototype screenshots"></div>
+        <p class="shots-note" data-note="quiz" hidden>Figma design prototype</p>
+        <p class="links"><a href="https://github.com/AboodAlblushi/PersonalityQuiz" target="_blank" rel="noopener">View on GitHub →</a></p>
+      </article>
+
+      <p class="more">More on <a href="https://github.com/AboodAlblushi?tab=repositories" target="_blank" rel="noopener">GitHub</a>, including a recipe site and a Flappy Bird game.</p>
+    </section>
+
+    <!-- LIVE WORLD CLOCK -->
+    <section id="clock" class="clock-section" aria-labelledby="clock-h">
+      <h2 id="clock-h" class="label">World clock</h2>
+      <p class="clock-intro">A live version of my World Clock project. Add any city to compare times.</p>
+      <div class="clocks" id="clocks" aria-live="off"></div>
+      <form class="add-clock" id="add-clock">
+        <label for="zone-select">Add a city</label>
+        <select id="zone-select"></select>
+        <button class="btn" type="submit">Add</button>
+      </form>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h" class="label">Experience &amp; education</h2>
+
+      <div class="row">
+        <div class="row-meta">Aug – Sep 2025</div>
+        <div class="row-body">
+          <h3>IT Intern · CodeXperts IT Solutions</h3>
+          <ul>
+            <li>Completed a 6-week hands-on IT internship, contributing to development tasks and technical assignments.</li>
+            <li>Built an e-commerce web app in C# with ASP.NET Core MVC (.NET 8).</li>
+            <li>Developed Python mini-projects to strengthen programming logic and structured problem-solving.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="row-meta">Short-term</div>
+        <div class="row-body">
+          <h3>Project Manager · Bahrain Fleet for Delivery</h3>
+          <ul>
+            <li>Took part in planning and coordination meetings for the company's digital delivery application during its pre-launch phase.</li>
+            <li>Helped recruit and onboard staff for the sales and IT teams.</li>
+            <li>Acquired and onboarded merchants, negotiating commercial terms and securing signed agreements.</li>
+            <li>Oversaw day-to-day IT and sales work to keep tasks on track across both teams.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="row-meta">July 2025</div>
+        <div class="row-body">
+          <h3>Software Engineering Course · Localized Skills Union</h3>
+          <ul>
+            <li>Six-month intensive programme covering front-end, full-stack, back-end and DevOps: HTML/CSS, JavaScript, React, Java, Spring Boot, PostgreSQL and CI/CD practices.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="row-meta">2023 – 2027</div>
+        <div class="row-body">
+          <h3>Bachelor of ICT (Programming Major) · Bahrain Polytechnic</h3>
+          <p class="muted">Mobile Programming, Advanced Programming, Advanced AI, Math for Computer Science, Unix Systems, Database Systems, Information Security, Web Fundamentals, System Analysis &amp; Design.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h" class="label">Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Languages &amp; web</h3>
+          <p>Java, JavaScript, Python, C#, Swift, React, HTML5, CSS3</p>
+        </div>
+        <div>
+          <h3>Backend, data &amp; DevOps</h3>
+          <p>Spring Boot, ASP.NET Core, PostgreSQL, CI/CD practices</p>
+        </div>
+        <div>
+          <h3>Tools</h3>
+          <p>Visual Studio Code, NetBeans, Git &amp; GitHub</p>
+        </div>
+        <div>
+          <h3>Working style</h3>
+          <p>Structured problem-solving, team collaboration, quick learner, clear communication, cross-functional coordination</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h" class="label">Contact</h2>
+      <p class="contact-line">Open to a final-year internship from <strong>21 February 2027</strong>.</p>
+      <p class="contact-mail"><a href="mailto:abdullahebrahimalblushi@gmail.com">abdullahebrahimalblushi@gmail.com</a></p>
+      <div class="cta">
+        <a class="btn primary" href="assets/Abdullah-Alblushi-CV.pdf" download>Download CV</a>
+        <a class="btn" href="https://github.com/AboodAlblushi" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/abdullah-albalooshi-92742529a/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Abdullah Alblushi · Bahrain</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
